@@ -15,6 +15,6 @@
       ]
     }
   },
-  "forwardPorts": [8080, 3000, 5432, 9200, 5601],
+  "forwardPorts": [8080, 3000, 5432, 9200, 5601, 8090],
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y docker.io docker-compose && sudo chmod 666 /var/run/docker.sock || true"
 }
