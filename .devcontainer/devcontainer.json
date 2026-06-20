@@ -1,0 +1,20 @@
+{
+  "name": "Fullstack Spring & Next.js Dev",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "mounts": [
+    "source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-boot-dev-pack",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  },
+  "forwardPorts": [8080, 3000, 5432, 9200, 5601],
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y docker.io docker-compose && sudo chmod 666 /var/run/docker.sock || true"
+}
